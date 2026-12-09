@@ -1,0 +1,67 @@
+{
+  "seo": {
+    "title": "estudio.yaga.haus | Producción Audiovisual, Podcast y Música en Tehuantepec",
+    "description": "Estudio de producción audiovisual, podcast, fotografía, grabación musical y fabricación de utilería CNC en Santo Domingo Tehuantepec, Oaxaca."
+  },
+  "hero": {
+    "logoAlt": "estudio.yaga.haus — Estudio de Producción Creativa",
+    "imagenes": [
+      "/assets/images/estudio1.jpg",
+      "/assets/images/estudio2.jpg",
+      "/assets/images/estudio4.jpg"
+    ],
+    "prefijo": "PRODUCIMOS",
+    "palabras": [
+      "PODCAST",
+      "FOTOGRAFÍA",
+      "VIDEO",
+      "MÚSICA",
+      "CONTENIDO"
+    ],
+    "scrollHint": "Conoce el estudio"
+  },
+  "manifiesto": {
+    "titulo": "Producimos contenidos que conectan.",
+    "descripcion": "Un espacio independiente en Tehuantepec para crear con calidad y cercanía: contamos con sala de espera, dos estudios climatizados, patio abierto y taller de fabricación CNC para utilería. Y lo más importante, el talento local de presentadores, creativos y artistas visuales residentes del Istmo de Tehuantepec.",
+    "tags": [
+      "CONTENIDOS",
+      "FOTOGRAFÍA",
+      "AUDIOVISUAL",
+      "MÚSICA",
+      "UTILERÍA",
+      "FABRICACIÓN CNC",
+      "TALENTOS LOCALES"
+    ],
+    "cta": {
+      "texto": "Hablemos de tu proyecto",
+      "url": "/contacto"
+    },
+    "galeria": [
+      {
+        "imagen": "/assets/images/estudio2.jpg",
+        "alt": "Fachada del estudio",
+        "pie": "Fachada / Emiliano Zapata No. 2, Barrio Santa María en Tehuantepec."
+      },
+     {
+        "imagen": "/assets/images/estudio1.jpg",
+        "alt": "Estudio de grabación audiovisual y podcast climatizado",
+        "pie": "Estudio 1 / Iluminación / Acústica tratada / Ambiente climatizado."
+      },
+      {
+        "imagen": "/assets/images/estudio5.jpg",
+        "alt": "Estudio 2 - Sala de reuniones",
+        "pie": "Estudio 2 / Sala de reuniones audiovisual."
+      },
+      {
+        "imagen": "/assets/images/estudio4.jpg",
+        "alt": "Sala de espera",
+        "pie": "Sala de espera / Ambiente climatizado / Luz natural + Asistida."
+      },
+      {
+        "imagen": "/assets/images/estudio3.jpg",
+        "alt": "Taller de fabricación y utilería CNC en Tehuantepec",
+        "pie": "Taller y maquilación · Corte en CNC router y fabricación de utilería personalizada."
+      }
+    ]
+  }
+}

@@ -2,22 +2,31 @@
   "showSocials": true,
   "enlaces": [
     {
-      "texto": "Inicio",
+      "texto": "INICIO",
       "url": "/"
     },
-    {
-      "texto": "Sobre Mi",
-      "url": "/sobre-mi"
+   {
+      "texto": "UBICACIÓN",
+      "url": "https://maps.app.goo.gl/327pYvkYxViMqsc76"
     },
     {
-      "texto": "Blog",
+      "texto": "PROYECTOS",
+      "submenu": [
+        {
+          "texto": "PODCAST: CUÉNTALE A MALENI",
+          "url": "/maleniruiz"
+        }
+      ]
+    },
+    {
+      "texto": "BLOG",
       "url": "/blog"
     }
   ],
   "botones": [
     {
-      "texto": "¡Agenda vía WhatsApp!",
-      "url": "https://wa.me/529710000000"
+      "texto": "Contáctenos",
+      "url": "/contacto"
     }
   ]
 }
